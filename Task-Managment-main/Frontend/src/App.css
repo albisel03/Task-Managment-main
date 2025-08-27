@@ -1,0 +1,7 @@
+
+
+.tablecell-name,.tablecell-des{
+    max-width: 126px;
+    white-space: normal;
+    word-wrap: break-word;
+}
